@@ -1,0 +1,403 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Bachisland</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Courier+Prime&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: an upscale island-show bachelorette, bold color blocks, magazine clean
+   IDEA a phone-first invitation built from saturated color slabs: pink, sky and orchid, each section a new slab
+   PICTURE the opening water scene with a soft gradient heart behind the "bachisland" wordmark; Islander photos in arch, circle and heart crops
+   COLOUR pool blue, hot pink, orchid purple, white type; sunny yellow only in the heart
+   TYPE Poppins bold/light pairs + Courier Prime notes + Great Vibes for names
+   LAYOUT centered invite on top; slabs below with text and photo side by side on desktop, stacked on phones */
+:root{color-scheme:light;--pink:#e85fb3;--pink2:#f07cc4;--blue:#58adee;--blue2:#4a96d8;--orchid:#b27adf;--ink:#2a1730;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--blue);color:var(--white);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;line-height:1;letter-spacing:-.02em}
+h2{font-size:clamp(44px,7vw,84px)}
+h2 span,h1 span{font-weight:300}
+.note{font-family:"Courier Prime",monospace;font-size:16px;line-height:1.35}
+.name{font-family:"Great Vibes",cursive;font-weight:400}
+.caps{font-size:13px;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));position:relative;overflow:hidden}
+.wrap{max-width:1120px;margin:0 auto;position:relative}
+.pink{background:var(--pink)}.blue{background:var(--blue)}.blue2{background:var(--blue2)}.orchid{background:var(--orchid)}.white{background:#fff;color:var(--ink)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);color:var(--ink);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#fff;z-index:6}
+nav .wrap{display:flex;gap:4px 20px;align-items:center;flex-wrap:wrap}
+nav b{font-size:21px;font-weight:800;margin-right:auto;letter-spacing:-.02em}
+nav b span{font-weight:300}
+nav a{color:var(--ink);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:6px 0}
+nav a:hover{color:var(--pink)}
+.hero{text-align:center;background:linear-gradient(180deg,#5cb8ee 0%,#8fd2f3 42%,#7fd8de 52%,#3fb7c9 100%);padding-bottom:0}
+.hero::before{content:"";position:absolute;left:0;right:0;top:52%;bottom:0;background:radial-gradient(ellipse 90px 22px at 20% 30%,rgba(255,255,255,.28),transparent 70%),radial-gradient(ellipse 120px 26px at 70% 55%,rgba(255,255,255,.22),transparent 70%),radial-gradient(ellipse 70px 18px at 45% 80%,rgba(255,255,255,.25),transparent 70%);background-size:260px 140px,340px 180px,220px 120px}
+.arc{width:min(440px,90%);height:auto;display:block;margin:0 auto -6px;position:relative;z-index:2}
+.hero .wrap>*{position:relative;z-index:2}
+.hero .wrap>.logo{z-index:1}
+.logo{position:relative;display:inline-block;margin-top:6px}
+.logo svg{position:absolute;left:50%;top:50%;width:min(280px,50vw);height:auto;transform:translate(-50%,-48%);z-index:-1;opacity:.85}
+.logo h1{position:relative;z-index:1;font-size:clamp(60px,11vw,128px);text-shadow:0 2px 18px rgba(0,60,110,.18)}
+.logo small{position:relative;z-index:1;display:block;text-align:right;font-size:clamp(20px,2.6vw,30px);font-weight:400;margin-top:-4px}
+.starring{font-size:clamp(34px,4.4vw,50px);margin:26px 0 0}
+.pill{display:inline-block;background:var(--pink);color:#fff;border-radius:99px;padding:12px 32px;font-size:clamp(15px,2vw,20px);font-weight:600;letter-spacing:.24em;margin-top:22px}
+.pin{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:22px;font-size:20px}
+.pin svg{width:22px;height:30px}
+.count{display:flex;justify-content:center;gap:12px;margin:26px auto 0;flex-wrap:wrap}
+.count div{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.55);border-radius:18px;padding:12px 18px;min-width:92px;backdrop-filter:blur(4px)}
+.count b{display:block;font-size:36px;font-weight:700;line-height:1}
+.count span{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.count p{flex-basis:100%;margin:6px 0 0;font-size:15px}
+.celebrate{margin-top:clamp(40px,6vw,72px);margin-left:calc(-1*max(5vw,16px));margin-right:calc(-1*max(5vw,16px));background:var(--blue);padding:18px 16px;font-size:clamp(16px,2.2vw,22px);font-weight:700;letter-spacing:.32em}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.lead{font-size:clamp(17px,1.8vw,19px);max-width:34em;margin:18px 0 0}
+.arch{width:min(100%,420px);justify-self:center;margin:0}
+.arch img,.epphoto img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 24px 50px rgba(40,10,60,.25)}
+.epphoto{width:min(100%,400px);margin:0}
+.villapic{margin:0;width:100%}
+.villapic img{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 24px 50px rgba(40,10,60,.3)}
+.bride{margin-top:28px}
+.bride .name{font-size:clamp(54px,7vw,84px);line-height:1;display:block;margin-top:4px}
+.annot{display:flex;gap:10px;align-items:flex-start;margin-top:16px;max-width:22em}
+.annot svg{flex:none;width:44px;height:28px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round}
+.isl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px;align-items:start;max-width:960px}
+.icard{margin:0;aspect-ratio:5/6;overflow:hidden;border-radius:14px;box-shadow:0 16px 34px rgba(80,10,60,.25)}
+.icard img{width:100%;height:100%;object-fit:cover;display:block}
+.icard.bride{grid-column:span 2;grid-row:span 2}
+.islander{text-align:center}
+.islander .ph{width:clamp(120px,15vw,170px);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:0 auto;border:4px solid rgba(255,255,255,.85);box-shadow:0 14px 30px rgba(0,40,90,.2)}
+.islander .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.islander .name{font-size:clamp(36px,3.6vw,46px);line-height:1.1;display:block;margin-top:10px}
+.islander.lead-bride{grid-column:1/-1}
+.islander.lead-bride .ph{width:clamp(170px,20vw,230px);border-color:var(--pink)}
+.islander .caps{opacity:.9}
+.info{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.info li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;align-items:start}
+.info svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;font:inherit;font-size:15px;font-weight:600;background:var(--pink);color:#fff;text-decoration:none;border-radius:99px;padding:12px 26px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;border:2px solid #fff}
+.orchid .btn{background:var(--pink)}
+.pink .btn{background:var(--blue2)}
+.heart{width:min(100%,400px);justify-self:center;filter:drop-shadow(0 22px 40px rgba(60,10,60,.28))}
+.heart svg{width:100%;height:auto;display:block}
+.dayhead{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.dayhead .caps{background:rgba(255,255,255,.22);border-radius:99px;padding:6px 14px}
+.ep h2 .sm{display:block;font-size:.42em;font-weight:300;letter-spacing:0;margin-top:8px}
+.theme{display:inline-block;margin-top:18px;background:#fff;color:var(--ink);border-radius:99px;padding:8px 20px;font-weight:600}
+.theme i{font-style:normal;color:var(--pink)}
+.blue .theme i,.blue2 .theme i{color:var(--blue2)}
+.sched{list-style:none;margin:28px 0 0;padding:0}
+.sched li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:14px 0;border-top:1px solid rgba(255,255,255,.4)}
+.sched li:last-child{border-bottom:1px solid rgba(255,255,255,.4)}
+.sched time{font-size:13px;font-weight:600;letter-spacing:.18em;white-space:nowrap;padding-top:3px}
+.sched b{display:block;font-size:19px;font-weight:600}
+.sched span{display:block;font-size:15px;opacity:.92}
+.notes{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:22px;padding:20px 22px;margin-top:26px}
+.notes ul{margin:10px 0 0;padding-left:20px}
+.notes li{margin:4px 0}
+.sw{display:flex;gap:8px;margin-top:12px}
+.sw i{width:28px;height:28px;border-radius:50%;border:2px solid #fff}
+.epside{display:grid;gap:18px;justify-items:center;align-self:start}
+.epside .note{text-align:center;max-width:16em}
+.text{text-align:center}
+.text .phone{display:inline-block;background:#fff;color:var(--ink);border-radius:26px 26px 26px 8px;padding:18px 24px;max-width:34em;text-align:left;box-shadow:0 14px 30px rgba(0,30,80,.18)}
+.text .phone .caps{color:var(--pink);display:block;margin-bottom:6px}
+.next{text-align:center;margin-top:44px}
+.next .name{font-size:clamp(46px,6vw,70px)}
+.wx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px}
+.wx div{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);border-radius:22px;padding:20px;text-align:center}
+.wx b{display:block;font-size:clamp(36px,4.4vw,52px);font-weight:700;line-height:1.05}
+.wx span{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.dine{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:30px}
+.dine div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.4)}
+.dine b{font-size:20px;font-weight:600}
+.dine em{font-style:normal;font-size:14px;font-weight:600;white-space:nowrap;text-align:right}
+.dine span{grid-column:1/-1;font-size:15px;opacity:.92}
+.dine small{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.packbar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 54px);z-index:4;background:#fff;border:2px solid #f6cfe6;border-radius:20px;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:28px 0 20px}
+.packbar strong{font-weight:700;white-space:nowrap}
+.meter{flex:1 1 200px;height:10px;border-radius:99px;background:#fbe3f1;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--blue));border-radius:99px;transition:width .3s}
+.white .btn{font-size:13px;padding:9px 18px}
+.white .btn.ghost{border-color:var(--pink);color:var(--pink)}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.grp{background:#fdf2f9;border-radius:24px;padding:20px 22px}
+.grp h3{font-size:24px;font-weight:700;margin-bottom:6px}
+.grp h3 span{font-weight:300}
+.item{display:flex;align-items:center;gap:12px;padding:9px 0;cursor:pointer;border-bottom:1px solid #f6d9ea}
+.item:last-of-type{border-bottom:0}
+.item input{appearance:none;flex:0 0 24px;height:24px;border:2px solid var(--pink);border-radius:8px;margin:0;display:grid;place-items:center;cursor:pointer;background:#fff}
+.item input:checked{background:var(--pink)}
+.item input:checked::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.item input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.item span{flex:1}
+.item input:checked+span{text-decoration:line-through;opacity:.55}
+.item em{font-style:normal;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--c);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.item .x{border:0;background:none;color:#a07a92;font-size:20px;cursor:pointer;padding:0 4px}
+.add{display:flex;gap:8px;margin-top:12px}
+.add input{flex:1;font:inherit;font-size:16px;padding:9px 16px;border-radius:99px;border:2px solid #f6cfe6;background:#fff;color:var(--ink)}
+.confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}
+.addr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.addr div{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:24px;padding:22px 24px}
+.addr h3{font-size:22px;font-weight:700;margin:6px 0 8px}
+.addr address{font-style:normal;font-size:16px}
+.addr .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.addr .links a{font-size:13px;padding:8px 16px}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.rules div{border-top:2px solid #fff;padding-top:14px}
+.rules h3{font-size:21px;font-weight:700;margin-bottom:6px}
+.rules p{margin:0;font-size:16px}
+.final{text-align:center}
+.final p{font-size:clamp(18px,2vw,21px);max-width:30em;margin:18px auto 0}
+.final .name{font-size:clamp(46px,6vw,72px);display:block;margin-top:16px}
+.final svg{width:min(220px,52vw);height:auto;margin-top:18px}
+footer{background:var(--ink);color:#f3dbe9;text-align:center;font-size:14px;padding:22px 16px}
+@media(max-width:860px){.isl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.icard.bride{grid-row:auto;width:min(100%,440px);justify-self:center}.split{grid-template-columns:minmax(0,1fr)}.wx{grid-template-columns:repeat(2,minmax(0,1fr))}.dine{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.groups,.addr{grid-template-columns:minmax(0,1fr)}.sched li{grid-template-columns:92px minmax(0,1fr);gap:12px}nav b{flex-basis:100%}.packbar{top:calc(env(safe-area-inset-top,0px) + 92px)}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="heartclip" clipPathUnits="objectBoundingBox"><path d="M.5 .2 C.38 -.02 .04 0 .02 .3 C0 .55 .3 .75 .5 .97 C.7 .75 1 .55 .98 .3 C.96 0 .62 -.02 .5 .2Z"/></clipPath></defs></svg>
+
+<nav><div class="wrap"><b>bach<span>island</span></b><a href="#islanders">Islanders</a><a href="#villa">Villa</a><a href="#fri">Episodes</a><a href="#weather">Weather</a><a href="#pack">Suitcase</a><a href="#addresses">Addresses</a><a href="#extras">Extras</a><a href="#dining">Dining</a></div></nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <svg class="arc" viewBox="0 0 440 90" aria-hidden="true"><defs><path id="arcp" d="M40 84 Q220 -10 400 84"/></defs><text font-family="Poppins" font-weight="400" font-size="34" fill="#fff" text-anchor="middle" letter-spacing="2"><textPath href="#arcp" startOffset="50%">you got a text!</textPath></text></svg>
+    <div class="logo">
+      <svg viewBox="0 0 200 180" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7df5a"/><stop offset=".55" stop-color="#e9e48a"/><stop offset="1" stop-color="#7cc8f2"/></linearGradient></defs><path d="M100 40 C80 -2 6 0 4 62 C2 110 60 140 100 176 C140 140 198 110 196 62 C194 0 120 -2 100 40Z" fill="url(#hg)" opacity=".95"/></svg>
+      <h1>bach<span>island</span></h1>
+      <small>puerto vallarta</small>
+    </div>
+    <div class="name starring">starring our bride, Jazmah</div>
+    <div class="pill">JANUARY 15 – 18, 2027</div>
+    <div class="pin"><svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0C5 0 0 5 0 11c0 8 11 19 11 19s11-11 11-19C22 5 17 0 11 0zm0 15a4 4 0 110-8 4 4 0 010 8z" fill="#fff"/></svg>Riu Palace Pacifico, Nuevo Vallarta</div>
+    <div class="count" id="count"><div><b id="cd">–</b><span>days</span></div><div><b id="ch">–</b><span>hours</span></div><div><b id="cm">–</b><span>minutes</span></div><p id="cnote">until the Islanders enter the villa</p></div>
+    <div class="celebrate">LET'S CELEBRATE!</div>
+  </div>
+</header>
+
+<section class="band blue">
+  <div class="wrap split">
+    <div>
+      <span class="caps">Let's celebrate</span>
+      <p class="lead">Jazmah is locked in for life, and before she says "I do" to her future wife, we're taking her to Nuevo Vallarta for four days of sun, spa, laughs and fun, all without leaving the villa.</p>
+      <div class="bride"><span class="caps">The bride</span><span class="name">Jazmah</span></div>
+      <div class="annot"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 22 C14 4 28 2 40 8 M34 3 L40 8 L33 12"/></svg><span class="note">white for her, every single night</span></div>
+    </div>
+    <figure class="arch"><img src="islanders/jazmah.jpg" alt="Jazmah, the bride"></figure>
+  </div>
+</section>
+
+<section class="band pink" id="islanders">
+  <div class="wrap">
+    <h2><span>the</span>islanders</h2>
+    <p class="lead">Meet the Islanders: the friends and family joining Jazmah in the villa.</p>
+    <div class="isl-grid" id="isl"></div>
+  </div>
+</section>
+
+<section class="band orchid" id="villa">
+  <div class="wrap split">
+    <div>
+      <h2><span>the</span>villa</h2>
+      <p class="lead">Hotel Riu Palace Pacifico, our home for the weekend, right on the beach in Nuevo Vallarta.</p>
+      <ul class="info">
+        <li><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"/></svg><span>Adults only and all inclusive, 24 hours a day</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><circle cx="17" cy="7" r="3"/></svg><span>Beachfront on Banderas Bay, with pools and a sun deck</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 3v8M5 3v4a2 2 0 004 0V3M7 11v10"/><path d="M17 3c-2 2-2 6 0 8v10"/></svg><span>Nine restaurants, from gourmet to tacos by the pool</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 14l8-2 5-8 2 1-3 8 6 2 2-2 1 1-2 4-4 1-2-1-6 3-2-1 3-5-7-1z"/></svg><span>About 20 minutes from Puerto Vallarta airport (PVR)</span></li>
+      </ul>
+      <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Riu+Palace+Pacifico+Nuevo+Vallarta">Get directions</a><a class="btn ghost" href="https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico">Resort website</a></div>
+    </div>
+    <div class="epside">
+      <figure class="villapic"><img src="villa.jpg" alt="Aerial view of Hotel Riu Palace Pacifico on the beach in Nuevo Vallarta"></figure>
+      <div class="annot"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 22 C14 4 28 2 40 8 M34 3 L40 8 L33 12"/></svg><span class="note">tropical everything!</span></div>
+    </div>
+  </div>
+</section>
+
+<main id="episodes"></main>
+
+<section class="band blue2" id="weather">
+  <div class="wrap">
+    <h2><span>the</span>weather</h2>
+    <p class="lead">January is dry season on Banderas Bay: warm days, cool nights and almost no rain.</p>
+    <div class="wx">
+      <div><b>81°F</b><span>Average high</span></div>
+      <div><b>62°F</b><span>Average low</span></div>
+      <div><b>77°F</b><span>Ocean</span></div>
+      <div><b>6:41 PM</b><span>Sunset, Jan 16</span></div>
+    </div>
+    <div class="annot"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 22 C14 4 28 2 40 8 M34 3 L40 8 L33 12"/></svg><span class="note">only about 8% of January days get rain. bring a light layer for late nights by the beach.</span></div>
+    <p class="note" style="opacity:.8;margin-top:18px">Typical January averages from <a href="https://weatherspark.com/m/3402/1/Average-Weather-in-January-in-Puerto-Vallarta-Mexico" style="color:#fff">Weather Spark</a>. Check the live forecast the week before.</p>
+  </div>
+</section>
+
+<section class="band pink" id="playlist">
+  <div class="wrap split">
+    <div>
+      <h2><span>the</span>playlist</h2>
+      <p class="lead">Get ready to party! We started a Spotify playlist we'll be playing all weekend: by the pool, at the swim-up bar and while we get ready. Add your favorite party songs.</p>
+      <div class="btns"><span class="btn ghost" id="playlistBtn" aria-disabled="true">Playlist link coming soon</span></div>
+    </div>
+    <div class="epside">
+      <div class="annot"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 22 C14 4 28 2 40 8 M34 3 L40 8 L33 12"/></svg><span class="note">now playing: Crazy in Love, Island in the Sun, Last Dance, Leaving on a Jet Plane</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="pack">
+  <div class="wrap">
+    <h2 style="color:var(--pink)"><span>the</span>suitcase</h2>
+    <p class="lead">Tick things off as they go in your bag. Your list saves on your own phone, so every Islander gets their own.</p>
+    <div class="packbar"><strong id="ptext">0 of 0 packed</strong><div class="meter"><i id="pmeter"></i></div><div class="confirm" id="resetBox"><button class="btn ghost" id="resetBtn" type="button">Start over</button></div></div>
+    <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<section class="band blue" id="addresses">
+  <div class="wrap">
+    <h2><span>the</span>addresses</h2>
+    <div class="addr">
+      <div><span class="caps">The villa</span><h3>Hotel Riu Palace Pacifico</h3><address>Av. de los Cocoteros, Lote Hotelero G<br>Zona Hotelera, Nuevo Vallarta, Nayarit 63732, Mexico</address><div class="links"><a class="btn" href="https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico">Website</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Riu+Palace+Pacifico+Nuevo+Vallarta">Get directions</a></div></div>
+      <div><span class="caps">Landing in Mexico</span><h3>Puerto Vallarta Airport (PVR)</h3><address>Lic. Gustavo Díaz Ordaz International Airport<br>Km 7.5 Carretera a Tepic, Puerto Vallarta, Jalisco 48311, Mexico</address><div class="links"><a class="btn" href="https://www.aeropuertosgap.com.mx/en/puerto-vallarta-3.html">Website</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Puerto+Vallarta+International+Airport+PVR">Get directions</a></div></div>
+      <div><span class="caps">Flying out of Houston</span><h3>George Bush Intercontinental (IAH)</h3><address>2800 N Terminal Rd<br>Houston, TX 77032</address><div class="links"><a class="btn" href="https://www.fly2houston.com/iah">Website</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=George+Bush+Intercontinental+Airport">Get directions</a></div></div>
+      <div><span class="caps">Parking &amp; shuttle</span><h3>Fast Park &amp; Relax (IAH)</h3><address>6655 Will Clayton Pkwy<br>Humble, TX 77338</address><div class="links"><a class="btn" href="https://www.thefastpark.com/airport-parking/houston-bush-intercontinental-iah">Website</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=6655+Will+Clayton+Pkwy+Humble+TX+77338">Get directions</a></div></div>
+    </div>
+    <div class="rules">
+      <div><h3>Passport</h3><p>You need a valid passport to fly to Mexico. Check the expiration date now, not the night before.</p></div>
+      <div><h3>Time &amp; money</h3><p>Nuevo Vallarta runs on Central Time, same as Houston. Pay in pesos when you can and use a card with no foreign transaction fees.</p></div>
+      <div><h3>Tipping</h3><p>Food and drinks are covered, but bring small bills in pesos or dollars to tip the staff.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band blue2" id="extras">
+  <div class="wrap">
+    <h2><span>the</span>extras</h2>
+    <p class="lead">Everything for all three days is right here at the villa. Here's what's on offer at the resort, and what costs extra.</p>
+    <div class="dine" id="extrasList"></div>
+    <p class="note" style="opacity:.85;margin-top:22px">From <a href="https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico" style="color:#fff">riu.com</a> and recent guest reviews. Prices are approximate and schedules change, so check the activity board when we arrive.</p>
+  </div>
+</section>
+
+<section class="band orchid" id="dining">
+  <div class="wrap">
+    <h2><span>the</span>dining</h2>
+    <p class="lead">Nine restaurants at the resort, all included. The resort requires appropriate attire at dinner.</p>
+    <div class="dine" id="dine"></div>
+    <p class="note" style="opacity:.85;margin-top:22px">Hours from <a href="https://www.riu.com/en/hotel/mexico/vallarta-riviera-nayarit/hotel-riu-palace-pacifico/gastronomy" style="color:#fff">riu.com</a>; the resort says times can change.</p>
+  </div>
+</section>
+
+<section class="band pink final" id="final">
+  <div class="wrap">
+    <span class="caps">Episode 4 finale</span>
+    <h2 style="margin-top:12px"><span>the final</span> recoupling</h2>
+    <p>Thank you for an unforgettable weekend! Here's to the bride, her future wife, and our next great adventure.</p>
+    <span class="name">Jazmah's coupled up for life</span>
+    <svg viewBox="0 0 260 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
+      <g transform="translate(100 22) rotate(-12)"><path d="M-24 0 H24 C24 48 15 72 0 76 C-15 72 -24 48 -24 0Z" fill="rgba(255,255,255,.3)"/><path d="M-21 22 H21 C20 50 12 68 0 71 C-12 68 -20 50 -21 22Z" fill="#f7df5a" stroke="none"/><path d="M0 76 V140 M-24 142 H24"/></g>
+      <g transform="translate(160 22) rotate(12)"><path d="M-24 0 H24 C24 48 15 72 0 76 C-15 72 -24 48 -24 0Z" fill="rgba(255,255,255,.3)"/><path d="M-21 22 H21 C20 50 12 68 0 71 C-12 68 -20 50 -21 22Z" fill="#f7df5a" stroke="none"/><path d="M0 76 V140 M-24 142 H24"/></g>
+      <path d="M130 8 v14 M123 15 h14 M50 64 v10 M45 69 h10 M212 74 v10 M207 79 h10"/>
+    </svg>
+  </div>
+</section>
+
+<footer>Made with love by her Islanders. Plans are a draft and will be updated as things get booked.</footer>
+
+<script>
+{
+const eps=[
+ {id:"fri",n:1,day:"FRIDAY",date:"Jan 15",title:"Islanders enter the villa",sub:"first night, first coupling",theme:"wildly in love",bg:"aqua",r:"3deg",pic:"fri",cap:"first night in the villa",
+  dress:"Animal print night out: leopard, cheetah, zebra, any print you love. Jazmah in white.",sw:["#c8924f","#6b4a2b","#1b1b1b","#ffffff"],song:"Crazy in Love",
+  plan:[["plane","ALL DAY","Arrivals at the villa","Land at PVR, check in, unpack and text the group chat."],["drink","AFTERNOON","Pool hang & cocktails","Claim a lounger by the pool. Let the vacation (and the drinks) begin."],["camera","7:00 PM","Content hour","Glam, photos and the first outfit reveal."],["dinner","7:30 PM","The first coupling","Welcome dinner with the sash and veil reveal for the bride."],["moon","9:30 PM","RIU Party or karaoke","If RIU's Friday party is on, take the free RIU shuttle to Riu Jalisco next door (white or neon theme). If not, karaoke or silent disco on the RIU stage."]]},
+ {id:"sat",n:2,day:"SATURDAY",date:"Jan 16",title:"Glow-up date",sub:"spa day in the villa",theme:"something new, something blue",bg:"stripe",r:"-3deg",pic:"sat",cap:"pampered in the villa",
+  text:"Islanders, today you will be treated to a day of pampering. Robes on, phones down...",
+  dress:"Royal blue swimwear for the beach and spa, with Jazmah in a white suit. Black and gold for the gourmet dinner, Jazmah in white.",sw:["#2346d6","#ffffff","#1b1b1b","#d4a53a"],song:"Island in the Sun",
+  plan:[["yoga","9:00 AM","Sunrise stretch & breakfast","Free RIU Fit yoga or stretching class, then a slow breakfast at La Península."],["spa","10:30 AM","Renova Spa morning","Free steam bath and relaxation pool for everyone. The bride gets the Ocean Harmony massage on the beach."],["beach","1:00 PM","Beach lunch & water toys","Tacos from Tiki Taco, then free kayaks and bodyboards. Parasailing off the beach for the brave."],["glam","4:00 PM","Salon glow-up","Mani-pedis and blowouts at the spa's beauty salon, then glam in the room."],["dinner","6:30 PM","Gourmet dinner at Krystal","Our fanciest night: black and gold at the resort's gourmet restaurant."],["music","8:30 PM","Martinis & the show","Martinis at the Daiquiri Bar, then the nightly show on the RIU stage."]]},
+ {id:"sun",n:3,day:"SUNDAY",date:"Jan 17",title:"Challenge day",sub:"friendships may be tested",theme:"margs & matrimony, then tequila sunrise",bg:"pool",r:"2deg",pic:"sun",cap:"who's coupling up?",
+  text:"Islanders, today's challenge will test how well you really know your bride...",
+  dress:"Sage and olive green swimwear by the pool, with Jazmah in gold. For dinner, sunrise colors in mini and midi dresses: yellow, orange, pink and red, with Jazmah in white.",sw:["#9bb56a","#5e6b3a","#f2b632","#f2742a","#d93a2b","#ffffff"],song:"Last Dance",
+  plan:[["pool","10:00 AM","Pool day","Claim the loungers, blow up the floaties, order round one."],["games","1:00 PM","Villa games","\"How well do you know Jazmah?\" trivia, then join the pool volleyball or the foam party if it's on that day."],["salsa","4:00 PM","Salsa lesson","Free RIU Fit salsa class. Practice for the dance floor tonight."],["camera","5:30 PM","Beach photo shoot","Group pictures on the sand before sunset."],["disco","8:00 PM","The final recoupling","Last big dinner at the Steak House. Jazmah is crowned our winner, we toast her future wife, then we dance."],["moon","LATE","Nightcap","The sports bar is open 24 hours for one last round."]]},
+ {id:"mon",n:4,day:"MONDAY",date:"Jan 18",title:"Leaving the villa",sub:"emotional goodbyes",theme:"comfy & cute",bg:"blush",r:"-2deg",pic:"mon",cap:"see you at the wedding!",
+  text:"Islanders, it's time to leave the villa. Please pack your bags...",
+  dress:"Comfy matching sets or your squad tee for the flight.",sw:["#a98bff","#e6dcff","#f5efe6"],song:"Leaving on a Jet Plane",
+  plan:[["coffee","9:00 AM","Last breakfast","One more mimosa, one more group photo."],["bag","LATE MORNING","Check out","Leave bags with the bell desk if your flight is later."],["plane","AFTERNOON","Airport & goodbyes","Leave the resort about 3 hours before an international flight home."]]}
+];
+
+
+const dining={dinner:[["Krystal","Gourmet","6:00 – 9:15 PM","The resort's gourmet dinner spot. Our pick for the fanciest night."],["Steak House","Steakhouse","6:00 – 9:30 PM","Grilled meats and sides. Reservations required."],["Kyoto","Asian","6:00 – 9:30 PM","À la carte Asian specialties."],["Guacamole","Mexican","6:00 – 9:30 PM","Starter buffet, then traditional Mexican dishes."],["La Toscana","Italian","6:00 – 9:30 PM","Pasta, pizza and a starter and dessert buffet."],["Elite Club Restaurant","Elite Club only","6:00 – 9:30 PM","Only for guests staying in Elite Club by RIU rooms."]],buffet:[["La Península","Main buffet","7 – 11 AM · 1 – 3 PM · 6 – 10 PM","Breakfast, lunch and dinner with live cooking stations and themed nights three times a week."]],pool:[["Pepe's Food","Grill & snacks","12:00 – 6:00 PM","Grilled food and snacks right by the pool."],["Tiki Taco","Taqueria","12:00 – 6:00 PM","Authentic tacos between swims."]]};
+
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const blocks={fri:"pink",sat:"blue",sun:"orchid",mon:"pink"};
+const photo={fri:"jasmine",sat:"jamila",sun:"trece",mon:"jelani"};
+const moods={fri:[["wild","Wildly in Love"]],sat:[["blue","Something Blue"]],sun:[["margs","Margs & Matrimony"],["sunrise","Tequila Sunrise"]]};
+const quip={fri:"spots, stripes and a little attitude",sat:"blue for the crew, white for the bride",sun:"margs by the pool, sunrise colors at dinner",mon:"comfy, cute, still camera ready"};
+const arrow='<svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 22 C14 4 28 2 40 8 M34 3 L40 8 L33 12"/></svg>';
+document.getElementById("episodes").innerHTML=eps.map(e=>`
+ ${e.text?`<section class="band blue2 text"><div class="wrap"><div class="phone"><span class="caps">I got a text!</span><span class="note">${esc(e.text)}</span></div></div></section>`:""}
+ <section class="band ${blocks[e.id]} ep" id="${e.id}"><div class="wrap split" style="align-items:start">
+  <div>
+   <div class="dayhead"><span class="caps">Episode ${e.n}</span></div>
+   <h2 style="margin-top:18px">${e.day.toLowerCase()}<span class="sm">${esc(e.title.toLowerCase())} · ${e.date}</span></h2>
+   <div class="theme">theme: <i>${esc(e.theme)}</i></div>
+   <ol class="sched">${e.plan.map(p=>`<li><time>${p[1]}</time><div><b>${esc(p[2])}</b><span>${esc(p[3])}</span></div></li>`).join("")}</ol>
+   <div class="notes"><span class="caps">Notes for the day</span><ul><li>${esc(e.dress)}</li><li>Now playing: ${esc(e.song)}</li></ul><div class="sw">${e.sw.map(c=>`<i style="background:${c}"></i>`).join("")}</div></div>
+  </div>
+  <div class="epside">
+   ${(moods[e.id]||[]).length?moods[e.id].map(m=>`<figure class="epphoto"><img src="moods/${m[0]}.jpg" alt="${esc(m[1])} outfit inspiration board" loading="lazy"><figcaption class="note" style="text-align:center;margin-top:10px">${esc(m[1])} inspo</figcaption></figure>`).join(""):`<figure class="epphoto"><img src="islanders/${photo[e.id]}.jpg" alt="" loading="lazy"></figure>`}
+   <div class="annot">${arrow}<span class="note">${esc(quip[e.id])}</span></div>
+  </div>
+ </div>
+ ${e.id==="mon"?`<div class="wrap next"><span class="name">next stop: the wedding</span></div>`:""}
+ </section>`).join("");
+
+const people=[["jazmah","Jazmah","the bride"],["jamila","Jamila"],["trece","Trece"],["jelani","Jelani"],["cindy","Cindy"],["jasmine","Jasmine"],["johnathan","Johnathan"]];
+document.getElementById("isl").innerHTML=people.slice(1).map(([f,n])=>`<figure class="icard"><img src="islanders/${f}.jpg" alt="${esc(n)}" loading="lazy"></figure>`).join("");
+
+const extras=[["Renova Spa","Extra","Massages, facials and body wraps. A 60-minute massage runs about $160. The signature Ocean Harmony massage is done on the beach."],["Beauty salon","Extra","Hair, manicures, pedicures and waxing at the spa. Book early for Saturday afternoon."],["Steam bath & relaxation pool","Included","Free at the spa. The hot tub is free too, but book a time at the spa desk."],["RIU Fit classes","Included","Yoga, Pilates, Zumba, stretching and salsa lessons, most of them free."],["Three pools","Included","A quiet pool (floaties allowed), the swim-up bar pool with music, and an activities pool with foam parties, volleyball and water aerobics."],["Beach & water toys","Included","Kayaks and bodyboards are free. Jet skis (about $60–75 for 30 min) and parasailing (about $75) come from beach vendors."],["Nightly show","Included","Around 8:30 PM on the RIU stage: live music, karaoke, silent disco, bingo and a Michael Jackson show."],["RIU Party","Included","Fridays 7–11 PM at sister resort Riu Jalisco, with a free shuttle about every 15 minutes. White or neon theme."],["Seven bars","Included","Martinis at the Daiquiri Bar, coffee and ice cream at Capuchino, and a sports bar open 24 hours."],["Stay at 1, play at 3","Included","Free use of the pools, breakfast and lunch at Riu Vallarta and Riu Jalisco next door."]];
+document.getElementById("extrasList").innerHTML=extras.map(r=>`<div><b>${esc(r[0])}</b><em>${esc(r[1])}</em><span>${esc(r[2])}</span></div>`).join("");
+const dk={dinner:"Dinner",buffet:"Buffet",pool:"Poolside"};
+document.getElementById("dine").innerHTML=Object.keys(dining).flatMap(k=>dining[k].map(r=>`<div><b>${esc(r[0])}</b><em>${esc(r[2])}</em><small>${dk[k]} · ${esc(r[1])}</small><span>${esc(r[3])}</span></div>`)).join("");
+
+const tgt=new Date(2027,0,15,0,0,0);
+function tick(){const ms=tgt-new Date();if(ms<=0){document.getElementById("count").innerHTML='<p>The Islanders are in the villa! ¡Salud, Jazmah!</p>';return}
+ document.getElementById("cd").textContent=Math.floor(ms/864e5);document.getElementById("ch").textContent=Math.floor(ms/36e5)%24;document.getElementById("cm").textContent=Math.floor(ms/6e4)%60}
+tick();setInterval(tick,30000);
+
+const groups=[
+ {t:"Must-haves",items:["Passport (check the expiration date)","Driver's license or second ID","Card with no foreign transaction fees","Pesos in small bills for tips","Flight and resort confirmations","Travel insurance details"]},
+ {t:"Outfits by episode",items:[["Animal print night-out look","Fri","#8a5a2b"],["Royal blue swimwear","Sat","#2346d6"],["Black and gold night-out look","Sat night","#1b1b1b"],["Sage or olive green swimwear","Sun","#6f8a3f"],["Sunrise mini or midi dress (yellow, orange, pink or red)","Sun night","#e0571f"],["Comfy matching set for the flight","Mon","#8a6ae6"]]},
+ {t:"Villa essentials",items:["Water bottle with your name on it","Reef-safe sunscreen","Big sunglasses for dramatic beach chats","Waterproof phone pouch","A floatie for the quiet pool","Sandals, slides and a beach bag"]},
+ {t:"Glam & party",items:["A card or small gift for Jazmah","Your squad accessory","Glam and grooming kit","Hair tools (same plugs as the US)","Shoes you can actually dance in"]},
+ {t:"Tech & wellness",items:["Phone charger and power bank","Daily meds and pain reliever","Electrolyte packets","Earbuds for the flight"]},
+ {t:"My extras",items:[],custom:true}
+];
+const KEY="liv-pack-v1";let st={done:{},extra:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&typeof s==="object"){st.done=s.done||{};st.extra=Array.isArray(s.extra)?s.extra:[]}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+function render(){
+ let total=0,done=0;
+ document.getElementById("groups").innerHTML=groups.map((gr,gi)=>{
+  const list=gr.custom?st.extra.map(x=>[x.text,null,null,x.id]):gr.items.map((it,ii)=>Array.isArray(it)?[it[0],it[1],it[2],"g"+gi+"i"+ii]:[it,null,null,"g"+gi+"i"+ii]);
+  const rows=list.map(([txt,tag,c,id])=>{total++;const on=!!st.done[id];if(on)done++;return `<label class="item"><input type="checkbox" data-id="${esc(id)}" ${on?"checked":""}><span>${esc(txt)}</span>${tag?`<em style="--c:${c}">${tag}</em>`:""}${gr.custom?`<button class="x" type="button" data-del="${esc(id)}" aria-label="Remove ${esc(txt)}">×</button>`:""}</label>`}).join("");
+  return `<div class="grp"><h3>${gr.t}</h3>${rows||(gr.custom?'<p style="color:var(--mute);margin:4px 0">Add anything else you need to remember.</p>':"")}${gr.custom?'<form class="add"><input id="addInput" maxlength="80" placeholder="e.g. Curling iron" aria-label="New item"><button class="btn solid" type="submit">Add</button></form>':""}</div>`}).join("");
+ document.getElementById("ptext").textContent=done===total&&total?"All packed. See you in the villa!":`${done} of ${total} packed`;
+ document.getElementById("pmeter").style.width=(total?done/total*100:0)+"%";
+}
+const G=document.getElementById("groups");
+G.addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;if(e.target.checked)st.done[id]=true;else delete st.done[id];save();render()});
+G.addEventListener("click",e=>{const id=e.target.dataset.del;if(!id)return;e.preventDefault();st.extra=st.extra.filter(x=>x.id!==id);delete st.done[id];save();render()});
+G.addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("addInput").value.trim();if(!v)return;st.extra.push({id:"x"+Date.now(),text:v});save();render();document.getElementById("addInput").focus()});
+const rb=document.getElementById("resetBox");
+rb.addEventListener("click",e=>{
+ if(e.target.id==="resetBtn"){rb.innerHTML='<span>Uncheck everything?</span><button class="btn solid" id="yes" type="button">Yes, start over</button><button class="btn" id="no" type="button">Keep it</button>'}
+ else if(e.target.id==="yes"){st.done={};save();render();rb.innerHTML='<button class="btn" id="resetBtn" type="button">Start over</button>'}
+ else if(e.target.id==="no"){rb.innerHTML='<button class="btn" id="resetBtn" type="button">Start over</button>'}
+});
+render();
+}
+</script>
+
+</body></html>
