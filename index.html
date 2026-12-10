@@ -99,6 +99,7 @@ nav a:hover{color:var(--pink)}
 .sw i{width:28px;height:28px;border-radius:50%;border:2px solid #fff}
 .epside{display:grid;gap:18px;justify-items:center;align-self:start}
 .epside .note{text-align:center;max-width:16em}
+.spotify{display:block;width:100%;max-width:440px;height:352px;border:0;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .text{text-align:center}
 .text .phone{display:inline-block;background:#fff;color:var(--ink);border-radius:26px 26px 26px 8px;padding:18px 24px;max-width:34em;text-align:left;box-shadow:0 14px 30px rgba(0,30,80,.18)}
 .text .phone .caps{color:var(--pink);display:block;margin-bottom:6px}
@@ -238,9 +239,10 @@ footer{background:var(--ink);color:#f3dbe9;text-align:center;font-size:14px;padd
     <div>
       <h2><span>the</span>playlist</h2>
       <p class="lead">Get ready to party! We started a Spotify playlist we'll be playing all weekend: by the pool, at the swim-up bar and while we get ready. Add your favorite party songs.</p>
-      <div class="btns"><span class="btn ghost" id="playlistBtn" aria-disabled="true">Playlist link coming soon</span></div>
+      <div class="btns"><a class="btn" id="playlistBtn" href="https://open.spotify.com/playlist/1PHHYcBEi8kSK7tN3HBMWw" target="_blank" rel="noopener">Open the playlist on Spotify</a></div>
     </div>
     <div class="epside">
+      <iframe class="spotify" title="BACHisland playlist on Spotify" src="https://open.spotify.com/embed/playlist/1PHHYcBEi8kSK7tN3HBMWw?utm_source=generator" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
       <div class="annot"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 22 C14 4 28 2 40 8 M34 3 L40 8 L33 12"/></svg><span class="note">now playing: Crazy in Love, Island in the Sun, Last Dance, Leaving on a Jet Plane</span></div>
     </div>
   </div>
