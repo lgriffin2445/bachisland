@@ -115,7 +115,7 @@ nav a:hover{color:var(--pink)}
 .dine em{font-style:normal;font-size:14px;font-weight:600;white-space:nowrap;text-align:right}
 .dine span{grid-column:1/-1;font-size:15px;opacity:.92}
 .dine small{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
-.packbar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 54px);z-index:4;background:#fff;border:2px solid #f6cfe6;border-radius:20px;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:28px 0 20px}
+.packbar{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--navh,54px));z-index:4;background:#fff;border:2px solid #f6cfe6;border-radius:20px;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:28px 0 20px}
 .packbar strong{font-weight:700;white-space:nowrap}
 .meter{flex:1 1 200px;height:10px;border-radius:99px;background:#fbe3f1;overflow:hidden}
 .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--blue));border-radius:99px;transition:width .3s}
@@ -154,12 +154,14 @@ nav a:hover{color:var(--pink)}
 .final svg{width:min(220px,52vw);height:auto;margin-top:18px}
 footer{background:var(--ink);color:#f3dbe9;text-align:center;font-size:14px;padding:22px 16px}
 @media(max-width:860px){.isl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.icard.bride{grid-row:auto;width:min(100%,440px);justify-self:center}.split{grid-template-columns:minmax(0,1fr)}.wx{grid-template-columns:repeat(2,minmax(0,1fr))}.dine{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.groups,.addr{grid-template-columns:minmax(0,1fr)}.sched li{grid-template-columns:92px minmax(0,1fr);gap:12px}nav b{flex-basis:100%}.packbar{top:calc(env(safe-area-inset-top,0px) + 92px)}}
+@media(max-width:600px){.groups,.addr{grid-template-columns:minmax(0,1fr)}.sched li{grid-template-columns:92px minmax(0,1fr);gap:12px}nav b{flex-basis:100%}.packbar{top:calc(env(safe-area-inset-top,0px) + var(--navh,92px))}}
+nav .links{display:flex;gap:4px 20px;flex-wrap:wrap;align-items:center}
+@media(max-width:860px){nav .wrap{flex-wrap:nowrap;gap:14px}nav .wrap>b{flex:none;flex-basis:auto;margin-right:0}nav .links{flex:1 1 auto;flex-wrap:nowrap;overflow-x:auto;gap:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .links::-webkit-scrollbar{display:none}nav .links a{flex:none}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="heartclip" clipPathUnits="objectBoundingBox"><path d="M.5 .2 C.38 -.02 .04 0 .02 .3 C0 .55 .3 .75 .5 .97 C.7 .75 1 .55 .98 .3 C.96 0 .62 -.02 .5 .2Z"/></clipPath></defs></svg>
 
-<nav><div class="wrap"><b>bach<span>island</span></b><a href="#islanders">Islanders</a><a href="#villa">Villa</a><a href="#fri">Episodes</a><a href="#weather">Weather</a><a href="#pack">Suitcase</a><a href="#addresses">Addresses</a><a href="#extras">Extras</a><a href="#dining">Dining</a></div></nav>
+<nav><div class="wrap"><b>bach<span>island</span></b><div class="links"><a href="#islanders">Islanders</a><a href="#villa">Villa</a><a href="#fri">Episodes</a><a href="#weather">Weather</a><a href="#playlist">Playlist</a><a href="#pack">Suitcase</a><a href="#addresses">Addresses</a><a href="#extras">Extras</a><a href="#dining">Dining</a></div></div></nav>
 
 <header class="band hero">
   <div class="wrap">
@@ -294,8 +296,8 @@ footer{background:var(--ink);color:#f3dbe9;text-align:center;font-size:14px;padd
 
 <section class="band pink final" id="final">
   <div class="wrap">
-    <span class="caps">Episode 4 finale</span>
-    <h2 style="margin-top:12px"><span>the final</span> recoupling</h2>
+    <span class="caps">Season finale</span>
+    <h2 style="margin-top:12px"><span>that's a</span> wrap</h2>
     <p>Thank you for an unforgettable weekend! Here's to the bride, her future wife, and our next great adventure.</p>
     <span class="name">Jazmah's coupled up for life</span>
     <svg viewBox="0 0 260 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
@@ -313,15 +315,15 @@ footer{background:var(--ink);color:#f3dbe9;text-align:center;font-size:14px;padd
 const eps=[
  {id:"fri",n:1,day:"FRIDAY",date:"Jan 15",title:"Islanders enter the villa",sub:"first night, first coupling",theme:"wildly in love",bg:"aqua",r:"3deg",pic:"fri",cap:"first night in the villa",
   dress:"Animal print night out: leopard, cheetah, zebra, any print you love. Jazmah in white.",sw:["#c8924f","#6b4a2b","#1b1b1b","#ffffff"],song:"Crazy in Love",
-  plan:[["plane","ALL DAY","Arrivals at the villa","Land at PVR, check in, unpack and text the group chat."],["drink","AFTERNOON","Pool hang & cocktails","Claim a lounger by the pool. Let the vacation (and the drinks) begin."],["camera","7:00 PM","Content hour","Glam, photos and the first outfit reveal."],["dinner","7:30 PM","The first coupling","Welcome dinner with the sash and veil reveal for the bride."],["moon","9:30 PM","RIU Party or karaoke","If RIU's Friday party is on, take the free RIU shuttle to Riu Jalisco next door (white or neon theme). If not, karaoke or silent disco on the RIU stage."]]},
+  plan:[["plane","ALL DAY","Arrivals at the villa","Land at PVR, check in, unpack and text the group chat."],["drink","AFTERNOON","Pool hang & cocktails","Claim a lounger by the pool. Let the vacation (and the drinks) begin."],["camera","7:00 PM","Content hour","Glam, photos and the first outfit reveal."],["dinner","7:30 PM","The first coupling","Welcome dinner with the sash and veil reveal for the bride."],["moon","9:30 PM","RIU Party or karaoke","Optional: if the RIU Party is on, take the free RIU shuttle to Riu Flamingos (the old Riu Jalisco), about 2 minutes away. Ask at check-in which theme it is that week. If not, karaoke or silent disco on our RIU stage."]]},
  {id:"sat",n:2,day:"SATURDAY",date:"Jan 16",title:"Glow-up date",sub:"spa day in the villa",theme:"something new, something blue",bg:"stripe",r:"-3deg",pic:"sat",cap:"pampered in the villa",
   text:"Islanders, today you will be treated to a day of pampering. Robes on, phones down...",
   dress:"Royal blue swimwear for the beach and spa, with Jazmah in a white suit. Black and gold for the gourmet dinner, Jazmah in white.",sw:["#2346d6","#ffffff","#1b1b1b","#d4a53a"],song:"Island in the Sun",
-  plan:[["yoga","9:00 AM","Sunrise stretch & breakfast","Free RIU Fit yoga or stretching class, then a slow breakfast at La Península."],["spa","10:30 AM","Renova Spa morning","Free steam bath and relaxation pool for everyone. The bride gets the Ocean Harmony massage on the beach."],["beach","1:00 PM","Beach lunch & water toys","Tacos from Tiki Taco, then free kayaks and bodyboards. Parasailing off the beach for the brave."],["glam","4:00 PM","Salon glow-up","Mani-pedis and blowouts at the spa's beauty salon, then glam in the room."],["dinner","6:30 PM","Gourmet dinner at Krystal","Our fanciest night: black and gold at the resort's gourmet restaurant."],["music","8:30 PM","Martinis & the show","Martinis at the Daiquiri Bar, then the nightly show on the RIU stage."]]},
+  plan:[["yoga","9:00 AM","Morning stretch & breakfast","Free RIU Fit yoga or stretching class, then a slow breakfast at La Península."],["spa","10:30 AM","Renova Spa morning","Free steam bath and relaxation pool for everyone. The bride gets the Ocean Harmony massage on the beach."],["beach","1:00 PM","Beach lunch & water toys","Tacos from Tiki Taco, then free kayaks and bodyboards. Parasailing off the beach for the brave."],["glam","4:00 PM","Salon glow-up","Mani-pedis and blowouts at the spa's beauty salon, then glam in the room."],["dinner","6:30 PM","Gourmet dinner at Krystal","Our fanciest night: black and gold at the resort's gourmet restaurant."],["music","8:30 PM","Martinis & the show","Martinis at the Daiquiri Bar, then the nightly show on the RIU stage."]]},
  {id:"sun",n:3,day:"SUNDAY",date:"Jan 17",title:"Challenge day",sub:"friendships may be tested",theme:"margs & matrimony, then tequila sunrise",bg:"pool",r:"2deg",pic:"sun",cap:"who's coupling up?",
   text:"Islanders, today's challenge will test how well you really know your bride...",
   dress:"Sage and olive green swimwear by the pool, with Jazmah in gold. For dinner, sunrise colors in mini and midi dresses: yellow, orange, pink and red, with Jazmah in white.",sw:["#9bb56a","#5e6b3a","#f2b632","#f2742a","#d93a2b","#ffffff"],song:"Last Dance",
-  plan:[["pool","10:00 AM","Pool day","Claim the loungers, blow up the floaties, order round one."],["games","1:00 PM","Villa games","\"How well do you know Jazmah?\" trivia, then join the pool volleyball or the foam party if it's on that day."],["salsa","4:00 PM","Salsa lesson","Free RIU Fit salsa class. Practice for the dance floor tonight."],["camera","5:30 PM","Beach photo shoot","Group pictures on the sand before sunset."],["disco","8:00 PM","The final recoupling","Last big dinner at the Steak House. Jazmah is crowned our winner, we toast her future wife, then we dance."],["moon","LATE","Nightcap","The sports bar is open 24 hours for one last round."]]},
+  plan:[["pool","10:00 AM","Margs by the pool","Claim the loungers, blow up the floaties and order the first round of margaritas at the swim-up bar."],["games","1:00 PM","Villa games","\"How well do you know Jazmah?\" trivia, then join the pool volleyball or the foam party if it's on that day."],["salsa","4:00 PM","Salsa lesson","Free RIU Fit salsa class. Practice for the dance floor tonight."],["camera","5:30 PM","Beach photo shoot","Group pictures on the sand before sunset."],["disco","8:00 PM","The final recoupling","Last big dinner at the Steak House. Jazmah is crowned our winner, we toast her future wife, then we dance."],["moon","LATE","Nightcap","The sports bar is open 24 hours for one last round."]]},
  {id:"mon",n:4,day:"MONDAY",date:"Jan 18",title:"Leaving the villa",sub:"emotional goodbyes",theme:"comfy & cute",bg:"blush",r:"-2deg",pic:"mon",cap:"see you at the wedding!",
   text:"Islanders, it's time to leave the villa. Please pack your bags...",
   dress:"Comfy matching sets or your squad tee for the flight.",sw:["#a98bff","#e6dcff","#f5efe6"],song:"Leaving on a Jet Plane",
@@ -358,7 +360,7 @@ document.getElementById("episodes").innerHTML=eps.map(e=>`
 const people=[["jazmah","Jazmah","the bride"],["jamila","Jamila"],["trece","Trece"],["jelani","Jelani"],["cindy","Cindy"],["jasmine","Jasmine"],["johnathan","Johnathan"]];
 document.getElementById("isl").innerHTML=people.slice(1).map(([f,n])=>`<figure class="icard"><img src="islanders/${f}.jpg" alt="${esc(n)}" loading="lazy"></figure>`).join("");
 
-const extras=[["Renova Spa","Extra","Massages, facials and body wraps. A 60-minute massage runs about $160. The signature Ocean Harmony massage is done on the beach."],["Beauty salon","Extra","Hair, manicures, pedicures and waxing at the spa. Book early for Saturday afternoon."],["Steam bath & relaxation pool","Included","Free at the spa. The hot tub is free too, but book a time at the spa desk."],["RIU Fit classes","Included","Yoga, Pilates, Zumba, stretching and salsa lessons, most of them free."],["Three pools","Included","A quiet pool (floaties allowed), the swim-up bar pool with music, and an activities pool with foam parties, volleyball and water aerobics."],["Beach & water toys","Included","Kayaks and bodyboards are free. Jet skis (about $60–75 for 30 min) and parasailing (about $75) come from beach vendors."],["Nightly show","Included","Around 8:30 PM on the RIU stage: live music, karaoke, silent disco, bingo and a Michael Jackson show."],["RIU Party","Included","Fridays 7–11 PM at sister resort Riu Jalisco, with a free shuttle about every 15 minutes. White or neon theme."],["Seven bars","Included","Martinis at the Daiquiri Bar, coffee and ice cream at Capuchino, and a sports bar open 24 hours."],["Stay at 1, play at 3","Included","Free use of the pools, breakfast and lunch at Riu Vallarta and Riu Jalisco next door."]];
+const extras=[["Renova Spa","Extra","Massages, facials and body wraps. A 60-minute massage runs about $160. The signature Ocean Harmony massage is done on the beach."],["Beauty salon","Extra","Hair, manicures, pedicures and waxing at the spa. Book early for Saturday afternoon."],["Steam bath & relaxation pool","Included","Free at the spa. The hot tub is free too, but book a time at the spa desk."],["RIU Fit classes","Included","Yoga, Pilates, Zumba, stretching and salsa lessons, most of them free."],["Three pools","Included","A quiet pool (floaties allowed), the swim-up bar pool with music, and an activities pool with foam parties, volleyball and water aerobics."],["Beach & water toys","Included","Kayaks and bodyboards are free. Jet skis (about $60–75 for 30 min) and parasailing (about $75) come from beach vendors."],["Nightly show","Included","Around 8:30 PM on the RIU stage: live music, karaoke, silent disco, bingo and a Michael Jackson show."],["RIU Party","Included","Once a week, usually Friday night, at sister resort Riu Flamingos (the old Riu Jalisco), about 2 minutes away by free RIU shuttle. The theme changes week to week: white, neon, jungle or pink."],["Seven bars","Included","Martinis at the Daiquiri Bar, coffee and ice cream at Capuchino, and a sports bar open 24 hours."],["Stay at 1, play at 3","Included","Free use of the pools, breakfast and lunch at Riu Vallarta and Riu Flamingos (the old Riu Jalisco) next door."]];
 document.getElementById("extrasList").innerHTML=extras.map(r=>`<div><b>${esc(r[0])}</b><em>${esc(r[1])}</em><span>${esc(r[2])}</span></div>`).join("");
 const dk={dinner:"Dinner",buffet:"Buffet",pool:"Poolside"};
 document.getElementById("dine").innerHTML=Object.keys(dining).flatMap(k=>dining[k].map(r=>`<div><b>${esc(r[0])}</b><em>${esc(r[2])}</em><small>${dk[k]} · ${esc(r[1])}</small><span>${esc(r[3])}</span></div>`)).join("");
@@ -400,6 +402,9 @@ rb.addEventListener("click",e=>{
 });
 render();
 }
+</script>
+<script>
+(()=>{const n=document.querySelector("nav");if(!n)return;const r=document.documentElement;const f=()=>{const v=n.offsetHeight;r.style.setProperty("--navh",v+"px");r.style.scrollPaddingTop="calc(env(safe-area-inset-top,0px) + "+(v+8)+"px)"};f();addEventListener("resize",f);if(window.ResizeObserver)new ResizeObserver(f).observe(n)})();
 </script>
 
 </body></html>
